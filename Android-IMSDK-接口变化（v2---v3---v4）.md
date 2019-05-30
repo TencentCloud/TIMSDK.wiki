@@ -1,10 +1,8 @@
-# Android IMSDK 接口变化（v2 - v3 - v4）
-
-### 包路径调整
+## 包路径调整
 
 IMSDKv3 版本之后对包路径进行了调整，由原来的 `com.tencent` 调整为 `com.tencent.imsdk` 。例如，类 `TIMManager` 在 v2 版本时类路径为 `com.tencent.TIMManager`，而在 v3 及 v4 版本的类路径为 `com.tencent.imsdk.TIMManager`。
 
-### 模块接口调整
+## 模块接口调整
 相比 IMSDKv2 版本，IMSDKv3 版本进行了模块功能调整。原来的 `imsdk.jar` 只保留了基本的功能，一些高级功能分离到了相应的扩展包中。调整后原来的 `imsdk.jar` 变成了如下几个包：
 > 基础功能包 —— `imsdk.jar`
 > 消息扩展包 —— `imsdk_msg_ext.jar`
