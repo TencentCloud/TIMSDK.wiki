@@ -1,10 +1,10 @@
 # iOS
 
-在 `TUIChatController` 中，**每一条消息在内部都是存储为 **`**TUIMessageCellData**` ** 或子类对象；当滑动消息列表时，再将  **`**TUIMessageCellData**`**  转换为 **`**TUIMessageCell**` ** 用于显示**。
+在 `TUIChatController` 中， **每一条消息在内部都是存储为** **`TUIMessageCellData`** 或子类对象；当滑动消息列表时，再将  **`TUIMessageCellData`**  转换为 **`TUIMessageCell`** 用于显示。
 
 通过设置 `TUIChatController` 回调 delegate，开发者可以控制具体的 `TUIMessageCell` 实例，达到定制消息的目的。
 
-示例：<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559284584520-2013f21c-8c81-4c1f-978b-9433d570f898.png#align=left&display=inline&height=443&name=image.png&originHeight=443&originWidth=257&size=79682&status=done&width=257)
+示例：<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/367185/1560496627443-94c131ed-8fe8-4352-bc79-ff346a2dc543.png#align=left&display=inline&height=517&name=Snip20190614_40.png&originHeight=443&originWidth=257&size=136362&status=done&width=300)
 
 红色线框是客服发过来的一段自定义消息。 `TUIKit` 内部并没有实现这种现实效果，因此需要您自己实现。分析后可发现，只需在 `TUIMessageCell` 的 container 里，添加两个 UILabel ，即可达到显示效果。
 
