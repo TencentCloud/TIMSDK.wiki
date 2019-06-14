@@ -1,11 +1,27 @@
 # 1、会话列表
 
-![image.png](https://main.qcloudimg.com/raw/67f7edf9f2e978ca53f953aa8cb4daed.png)
+<div align="center">
+<img src="https://main.qcloudimg.com/raw/67f7edf9f2e978ca53f953aa8cb4daed.png" width="300" height="535">
+</div>
 
 如上图，会话列表Layout由**标题区TitleBarLayout**与**列表区ConversationListLayout**组成，每一部分都提供了UI样式以及事件注册的接口可供修改。
 <a name="E8r0N"></a>
 ### 1.1 标题区TitleBarLayout
-标题区除了本身作为view所具有的属性功能之外，包含了三块区域：左、中、右，如下图，<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/366128/1559719008979-82f44e86-9364-492c-b654-9ad9ed690be3.png#align=left&display=inline&height=99&name=image.png&originHeight=198&originWidth=1084&size=29275&status=done&width=542)<br />可以参考api文档进行修改。比如在ConversationLayout中，<br />![image.png](https://main.qcloudimg.com/raw/8d01a8ea21358d9c02790cdf3991ca87.png)<br />隐藏了左边的LeftGroup，设置了中间的标题，隐藏了右边的文本，设置了右边的图片按钮，代码如下：
+标题区除了本身作为view所具有的属性功能之外，包含了三块区域：左、中、右，如下图，<br />
+
+<div align="center">
+<img src="https://cdn.nlark.com/yuque/0/2019/png/366128/1559719008979-82f44e86-9364-492c-b654-9ad9ed690be3.png#align=left&display=inline&height=99&name=image.png&originHeight=198&originWidth=1084&size=29275&status=done&width=542" width="300">
+</div>
+
+
+<br />可以参考api文档进行修改。比如在ConversationLayout中，<br />
+<div align="center">
+<img src="https://main.qcloudimg.com/raw/8d01a8ea21358d9c02790cdf3991ca87.png" width="300">
+</div>
+
+<br />
+
+隐藏了左边的LeftGroup，设置了中间的标题，隐藏了右边的文本，设置了右边的图片按钮，代码如下：
 
 ```java
 // 获取TitleBarLayout
