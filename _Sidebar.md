@@ -4,7 +4,7 @@
     * [iOS](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-iOS%E5%BF%AB%E9%80%9F%E9%9B%86%E6%88%90)
     * [Android](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-Android%E5%BF%AB%E9%80%9F%E9%9B%86%E6%88%90)
 * 快速搭建
-    * [iOS](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [iOS](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-iOS%E5%BF%AB%E9%80%9F%E6%90%AD%E5%BB%BA)
     * [Android](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * 修改界面样式
     * [iOS](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
