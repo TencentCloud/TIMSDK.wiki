@@ -4,7 +4,8 @@
 ## 头像修改
 <a name="PQHLc"></a>
 ### 默认头像图片
-`TUIKit` 的界面在显示用户时，会从用户资料中读取头像地址并显示。如果用户没有设置头像，则显示默认头像。<br />![default_group@2x.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559124219121-6f164d5f-e76a-480e-844e-9a9bb49a268e.png#align=left&display=inline&height=68&name=default_group%402x.png&originHeight=68&originWidth=67&size=4889&status=done&width=67)    ![default_head@2x.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559124219116-ad431ace-6e03-4bf4-89f0-dc3bc84d1b48.png#align=left&display=inline&height=68&name=default_head%402x.png&originHeight=68&originWidth=68&size=2898&status=done&width=68)<br />如果您不想使用以上图片，可以自行设置头像
+`TUIKit` 的界面在显示用户时，会从用户资料中读取头像地址并显示。如果用户没有设置头像，则显示默认头像。<br />![default_group@2x.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559124219121-6f164d5f-e76a-480e-844e-9a9bb49a268e.png#align=left&display=inline&height=68&name=default_group%402x.png&originHeight=68&originWidth=67&size=4889&status=done&width=67)    ![default_head@2x.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559124219116-ad431ace-6e03-4bf4-89f0-dc3bc84d1b48.png#align=left&display=inline&height=68&name=default_head%402x.png&originHeight=68&originWidth=68&size=2898&status=done&width=68)
+<br />如果您不想使用以上图片，可以自行设置头像
 
 ```objectivec
 TUIKitConfig *config = [TUIKitConfig defaultConfig]; 
@@ -37,20 +38,32 @@ config.avatarCornerRadius = 5.f;
 
 <a name="LlUuX"></a>
 ## 聊天界面配置
-配置聊天界面前，了解一下聊天界面 view 的组合方式很有必要。<br />![屏幕快照 2019-05-30 下午12.11.49.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559189552766-7be0fd8d-323e-4eb5-81bd-769187e5fb86.png#align=left&display=inline&height=232&name=%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202019-05-30%20%E4%B8%8B%E5%8D%8812.11.49.png&originHeight=232&originWidth=550&size=33517&status=done&width=550)<br />聊天页面主要由 `UITableView` 搭建完成，每一条消息是一个 `TUIMessageCell` 对象。 `TUIMessageCellData` 提供消息显示需要的各种数据。因此修改 CellData 就可以改变 MessageCell 的显示样式。
+配置聊天界面前，了解一下聊天界面 view 的组合方式很有必要。<br />
+<div align="center">
+<img src="https://cdn.nlark.com/yuque/0/2019/png/358398/1559189552766-7be0fd8d-323e-4eb5-81bd-769187e5fb86.png#align=left&display=inline&height=232&name=%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202019-05-30%20%E4%B8%8B%E5%8D%8812.11.49.png&originHeight=232&originWidth=550&size=33517&status=done&width=550">
+</div>
+<br />聊天页面主要由 `UITableView` 搭建完成，每一条消息是一个 `TUIMessageCell` 对象。 `TUIMessageCellData` 提供消息显示需要的各种数据。因此修改 CellData 就可以改变 MessageCell 的显示样式。
 <a name="ucpZw"></a>
 ### 
 <a name="sDD2Z"></a>
 ### 聊天背景设置
 聊天界面的实现类是 `TUIMessageController` , 可以通过 `TUIChatController` 的 `messageController` 属性访问到。由于 `TUIMessageController` 是标准的ViewController，所以可以使用iOS系统的标准方法设置背景色。
+
 ```objectivec
 TUIChatController *vc = ...; // 获取聊天窗口对象
 vc.messageController.view.backgroundColor = [UIColor greenColor];
 ```
-显示效果<br />![c938593e-4ea8-48c4-bd5d-f14028f27162.jpg](https://cdn.nlark.com/yuque/0/2019/jpeg/373259/1560488664326-eb76f4fc-1888-4a2f-85d2-6a6176c009f7.jpeg#align=left&display=inline&height=374&name=c938593e-4ea8-48c4-bd5d-f14028f27162.jpg&originHeight=2339&originWidth=1080&size=167867&status=done&width=173)
+
+显示效果<br />
+<div align="center">
+<img src="https://cdn.nlark.com/yuque/0/2019/jpeg/373259/1560488664326-eb76f4fc-1888-4a2f-85d2-6a6176c009f7.jpeg#align=left&display=inline&height=374&name=c938593e-4ea8-48c4-bd5d-f14028f27162.jpg&originHeight=2339&originWidth=1080&size=167867&status=done&width=173" width="300" height="535">
+</div>
 <a name="QH5NL"></a>
+
 ### 消息配置
-气泡图片<br />气泡Cell显示的图片从 `TUIBubbleMessageCellData` 获取，该对象提供了类方法可以设置图片。
+#### 气泡图片<br />
+气泡Cell显示的图片从 `TUIBubbleMessageCellData` 获取，该对象提供了类方法可以设置图片。
+
 ```objectivec
 // 设置发送气泡，包括普通状态和选中状态；设置接收的方法类似
 [TUIBubbleMessageCellData setOutgoingBubble:[UIImage imageNamed:@"bubble"]];
@@ -60,6 +73,7 @@ vc.messageController.view.backgroundColor = [UIColor greenColor];
 <a name="NlQLl"></a>
 #### 气泡边距
 在 `TUIKit` 中，文字和声音都会用到气泡显示。 `TUIMessageCellLayout` 提供了类方法设置 bubbleInsets。
+
 ```objectivec
 // 设置发送气泡边距；设置接收的方法类似
 [TUIMessageCellLayout outgoingTextMessageLayout].bubbleInsets = UIEdgeInsetsMake(10, 10, 20, 20);
@@ -80,6 +94,7 @@ vc.messageController.view.backgroundColor = [UIColor greenColor];
 头像是所有消息都有的内容，且属于 layout 配置，因此修改 `TUIMessageCellLayout` 可以改变所有消息的头像样式。
 <a name="dfAE0"></a>
 #### 头像大小
+
 ```objectivec
 // 设置发送头像大小；设置接收的方法类似
 [TUIMessageCellLayout outgoingMessageLayout].avatarSize = CGSizeMake(100, 100);
@@ -87,6 +102,7 @@ vc.messageController.view.backgroundColor = [UIColor greenColor];
 
 <a name="hcwKW"></a>
 #### 头像位置
+
 ```objectivec
 // 设置发送位置；设置接收的方法类似
 [TUIMessageCellLayout outgoingMessageLayout].avatarInsets = UIEdgeInsetsMake(10, 10, 20, 20);
@@ -104,7 +120,6 @@ vc.messageController.view.backgroundColor = [UIColor greenColor];
 [TUIMessageCellData setOutgoingTextColor:[UIColor redColor]];
 ```
 
-
 <a name="QzziP"></a>
 ## 输入框配置
 <a name="B1Bfd"></a>
@@ -120,7 +135,9 @@ vc.moreMenus = array; // 重新设置属性，立即生效
 当用户点击菜单里面的按钮， `TUIChatController` 会有回调事件通知上层。
 > 用户点击默认菜单时，也会有回调通知，但是您可以不用处理。
 
+<div align="center">
+<img src="https://cdn.nlark.com/yuque/0/2019/jpeg/373259/1560488844243-7d5659ab-289c-4e4c-b99c-2ba3ff6d8b19.jpeg#align=left&display=inline&height=338&name=bdf9a0a4-0c1c-4cc7-99b2-3d76b8e8d113.jpg&originHeight=1280&originWidth=591&size=53133&status=done&width=156" width="300" height="535">
+</div>
 
-![bdf9a0a4-0c1c-4cc7-99b2-3d76b8e8d113.jpg](https://cdn.nlark.com/yuque/0/2019/jpeg/373259/1560488844243-7d5659ab-289c-4e4c-b99c-2ba3ff6d8b19.jpeg#align=left&display=inline&height=338&name=bdf9a0a4-0c1c-4cc7-99b2-3d76b8e8d113.jpg&originHeight=1280&originWidth=591&size=53133&status=done&width=156)
 
 
