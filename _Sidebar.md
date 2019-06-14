@@ -11,9 +11,9 @@
     * Android
         * [1、会话列表](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-Android%E4%BF%AE%E6%94%B9%E7%95%8C%E9%9D%A2%E6%A0%B7%E5%BC%8F-%E4%BC%9A%E8%AF%9D%E5%88%97%E8%A1%A8)
         * [2、聊天窗口](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-Android%E4%BF%AE%E6%94%B9%E7%95%8C%E9%9D%A2%E6%A0%B7%E5%BC%8F-%E8%81%8A%E5%A4%A9%E7%95%8C%E9%9D%A2)
-            * [2.1、通知区域NoticeLayout]()
-            * [2.2、聊天区域MessageLayout]()
-            * [2.3、输入区域InputLayout]()
+            * [2.1、通知区域]()
+            * [2.2、聊天区域]()
+            * [2.3、输入区域]()
 * 自定义消息
     * [iOS](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-iOS%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B6%88%E6%81%AF)
     * [Android](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-Android%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B6%88%E6%81%AF)
