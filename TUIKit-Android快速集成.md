@@ -1,0 +1,48 @@
+# Android
+
+<a name="KMWXq"></a>
+## 开发环境要求
+- Android Studio 3.3.2
+- Gradle-4.1
+
+<a name="O07IU"></a>
+## 集成说明
+TUIKit支持aar集成和module源码集成两种方式
+
+<a name="BrRxs"></a>
+### aar集成
+如果用aar方式集成，这里需要指定libs文件夹下的aar的名称<br />
+> implementation(name: 'imsdk-xxx', ext: 'aar')
+
+最新aar下载：链接
+<a name="FvpOK"></a>
+### module源码集成
+> implementation project(**':tuikit'**)
+
+最新源码下载：链接
+
+<a name="yVdoN"></a>
+## 初始化
+在Application的onCreate中初始化即可：
+ ```
+public class DemoApplication extends Application {
+ 
+     @Override
+     public void onCreate() {
+         super.onCreate();
+
+         TUIKit.init(this, sdkAppID, TUIKit.getConfigs());
+     }
+ }
+```
+init方法的说明：
+```
+/**
+ * TUIKit的初始化函数
+ *
+ * @param context  应用的上下文，一般为对应应用的ApplicationContext
+ * @param sdkAppID 您在腾讯云注册应用时分配的sdkAppID
+ * @param configs  TUIKit的相关配置项，一般使用默认即可，需特殊配置参考API文档
+ */
+public static void init(Context context, int sdkAppID, TUIKitConfigs configs)
+```
