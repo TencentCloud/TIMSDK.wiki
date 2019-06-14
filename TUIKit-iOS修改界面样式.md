@@ -42,12 +42,12 @@ config.avatarCornerRadius = 5.f;
 ### 
 <a name="sDD2Z"></a>
 ### 聊天背景设置
-聊天界面的实现类是 `TUIMessageController` , 可以通过 `TUIChatController` 的 `messageController` 属性访问到。由于 `TUIMessageController` 是标准的ViewController，所以可以使用iOS系统的标准方法设置背景图片。
+聊天界面的实现类是 `TUIMessageController` , 可以通过 `TUIChatController` 的 `messageController` 属性访问到。由于 `TUIMessageController` 是标准的ViewController，所以可以使用iOS系统的标准方法设置背景色。
 ```objectivec
 TUIChatController *vc = ...; // 获取聊天窗口对象
-vc.messageController.view.backgroundColor = [UIColor colorWithPatternImage:[UIImage imageNamed:@"Doge"]];
+vc.messageController.view.backgroundColor = [UIColor greenColor];
 ```
-显示效果<br />![Simulator Screen Shot - iPhone X - 2019-05-30 at 15.54.21.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559203329847-1439bec5-7c91-4cae-ba2d-d3ea4e8016be.png#align=left&display=inline&height=433&name=Simulator%20Screen%20Shot%20-%20iPhone%20X%20-%202019-05-30%20at%2015.54.21.png&originHeight=433&originWidth=200&size=166367&status=done&width=200)
+显示效果<br />![c938593e-4ea8-48c4-bd5d-f14028f27162.jpg](https://cdn.nlark.com/yuque/0/2019/jpeg/373259/1560488664326-eb76f4fc-1888-4a2f-85d2-6a6176c009f7.jpeg#align=left&display=inline&height=374&name=c938593e-4ea8-48c4-bd5d-f14028f27162.jpg&originHeight=2339&originWidth=1080&size=167867&status=done&width=173)
 <a name="QH5NL"></a>
 ### 消息配置
 气泡图片<br />气泡Cell显示的图片从 `TUIBubbleMessageCellData` 获取，该对象提供了类方法可以设置图片。
@@ -121,6 +121,6 @@ vc.moreMenus = array; // 重新设置属性，立即生效
 > 用户点击默认菜单时，也会有回调通知，但是您可以不用处理。
 
 
-![Simulator Screen Shot - iPhone X - 2019-05-31 at 11.58.36.png](https://cdn.nlark.com/yuque/0/2019/png/358398/1559275171192-af11b298-2beb-4b97-9705-096962d491fe.png#align=left&display=inline&height=433&name=Simulator%20Screen%20Shot%20-%20iPhone%20X%20-%202019-05-31%20at%2011.58.36.png&originHeight=433&originWidth=200&size=31488&status=done&width=200)
+![bdf9a0a4-0c1c-4cc7-99b2-3d76b8e8d113.jpg](https://cdn.nlark.com/yuque/0/2019/jpeg/373259/1560488844243-7d5659ab-289c-4e4c-b99c-2ba3ff6d8b19.jpeg#align=left&display=inline&height=338&name=bdf9a0a4-0c1c-4cc7-99b2-3d76b8e8d113.jpg&originHeight=1280&originWidth=591&size=53133&status=done&width=156)
 
 
