@@ -58,7 +58,7 @@ chatLayout.setChatInfo(mChatInfo);
 
 <a name="75zWi"></a>
 ## 3、通讯录
-![](https://main.qcloudimg.com/raw/426866f6473e83dc579bc7e3c43e7834.png)<br />通讯录ContactLayout与上面使用方法一样，
+![](https://main.qcloudimg.com/raw/b40ecb0fd47e266da917dbd5ac2ee51b.png)<br />通讯录ContactLayout与上面使用方法一样，
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
