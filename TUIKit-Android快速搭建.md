@@ -4,7 +4,9 @@
 
 <a name="JqLso"></a>
 ## 1、会话列表
-![](https://main.qcloudimg.com/raw/fb74137e7c12128c1d248c9b8b1b7593.png)
+<div align="center">
+<img src="https://main.qcloudimg.com/raw/fb74137e7c12128c1d248c9b8b1b7593.png" width="300" height="535">
+</div>
 
 会话列表ConversationLayout继承自LinearLayout，数据的获取、同步、展示、交互已经在TUIKit内部封装，使用它就像使用Android普通的View一样方便。<br />在任意layout.xml里设置布局：
 ```xml
@@ -31,7 +33,10 @@ conversationLayout.initDefault();
 
 <a name="quOCL"></a>
 ## 2、聊天界面
-![](https://main.qcloudimg.com/raw/6ae4fb86cb785f97b99f79362b387f75.png)<br />和会话列表一样，聊天界面也继承自LinearLayout。聊天界面需要必要的聊天信息，比如对方id，单聊还是群聊等，这些信息构建ChatInfo类，通过setChatInfo完成初始化工作。<br />使用方法如下，在任意layout.xml里设置布局：
+<div align="center">
+<img src="https://main.qcloudimg.com/raw/6ae4fb86cb785f97b99f79362b387f75.png" width="300" height="535">
+</div>
+<br />和会话列表一样，聊天界面也继承自LinearLayout。聊天界面需要必要的聊天信息，比如对方id，单聊还是群聊等，这些信息构建ChatInfo类，通过setChatInfo完成初始化工作。<br />使用方法如下，在任意layout.xml里设置布局：
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -58,7 +63,10 @@ chatLayout.setChatInfo(mChatInfo);
 
 <a name="75zWi"></a>
 ## 3、通讯录
-![](https://main.qcloudimg.com/raw/b40ecb0fd47e266da917dbd5ac2ee51b.png)<br />通讯录ContactLayout与上面使用方法一样，
+<div align="center">
+<img src="https://main.qcloudimg.com/raw/b40ecb0fd47e266da917dbd5ac2ee51b.png" width="300" height="535">
+</div>
+<br />通讯录ContactLayout与上面使用方法一样，
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
