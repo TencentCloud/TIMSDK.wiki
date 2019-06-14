@@ -27,7 +27,7 @@ TUIKit 消息API类型请参见：MessageInfo.java
 
 <a name="pEfiA"></a>
 ## 3、自定义消息
-![image.png](https://cdn.nlark.com/yuque/0/2019/png/366128/1559828282814-0f544912-99e5-4c6b-bbe9-a98e41b04858.png#align=left&display=inline&height=517&name=image.png&originHeight=443&originWidth=257&size=79682&status=done&width=300)<br />很多情况下我们需要更多类型的消息，比如图文混排等富媒体格式，此时您仅需要实现自己富媒体消息的布局与交互逻辑并传入到TUIKit，TUIKit会完成这些渲染刷新工作<br />抽象为TUIKit内部，为下图的自定义消息部分：
+![Snip20190614_40.png](https://cdn.nlark.com/yuque/0/2019/png/367185/1560496627443-94c131ed-8fe8-4352-bc79-ff346a2dc543.png#align=left&display=inline&height=517&name=Snip20190614_40.png&originHeight=1712&originWidth=960&size=136362&status=done&width=300)<br />很多情况下我们需要更多类型的消息，比如图文混排等富媒体格式，此时您仅需要实现自己富媒体消息的布局与交互逻辑并传入到TUIKit，TUIKit会完成这些渲染刷新工作<br />抽象为TUIKit内部，为下图的自定义消息部分：
 
 ![](https://cdn.nlark.com/yuque/0/2019/png/366128/1559828441868-05b73bc4-4c0c-4a49-b6d1-46a454eae5ac.png#align=left&display=inline&height=357&originHeight=1002&originWidth=2028&size=0&status=done&width=723)<br />TUIKit内部实现了自定义消息的创建、发送与渲染，下面以发送一条可跳转到浏览器的超文本作为自定义消息，来帮助您快速实现自己的业务逻辑
 <a name="bjnpU"></a>
