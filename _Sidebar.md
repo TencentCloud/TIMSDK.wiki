@@ -13,7 +13,7 @@
         * [聊天窗口](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-Android%E4%BF%AE%E6%94%B9%E7%95%8C%E9%9D%A2%E6%A0%B7%E5%BC%8F-%E8%81%8A%E5%A4%A9%E7%95%8C%E9%9D%A2)
 * 自定义消息
     * [iOS](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-iOS%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B6%88%E6%81%AF)
-    * [Android](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [Android](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-Android%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B6%88%E6%81%AF)
 
 ## IMSDK v2 v3 v4 接口变化
 
