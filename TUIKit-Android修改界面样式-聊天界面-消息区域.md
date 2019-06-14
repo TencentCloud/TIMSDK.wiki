@@ -79,7 +79,7 @@ messageLayout.setChatTimeFontColor(0xEE00EE00);
 
 <a name="76QpJ"></a>
 #### 2.2.7 修改聊天的提示信息样式
-![image.png](https://cdn.nlark.com/yuque/0/2019/png/366128/1559823005262-b65f8551-5922-4f89-8f7b-0136acf762af.png#align=left&display=inline&height=531&name=image.png&originHeight=1890&originWidth=1068&size=422049&status=done&width=300)<br />群聊时会有某人加入群聊或者退群等提示消息，该消息也可以单独设置，默认与聊天时间线样式一致。
+![image.png](https://main.qcloudimg.com/raw/6018f155b438bb476ad5c7032a3d5cc8.png)<br />群聊时会有某人加入群聊或者退群等提示消息，该消息也可以单独设置，默认与聊天时间线样式一致。
 ```java
 // 从ChatLayout里获取MessageLayout
 MessageLayout messageLayout = layout.getMessageLayout();
