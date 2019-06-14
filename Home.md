@@ -2,9 +2,9 @@
 
 <table >
   <tr>
-    <th width="150px" style="text-align:center">功能模块</th>
-    <th width="150px" style="text-align:center">平台</th>
-    <th width="600px" style="text-align:center">文档链接</th>
+    <th width="180px" style="text-align:center">功能模块</th>
+    <th width="180px" style="text-align:center">平台</th>
+    <th width="500px" style="text-align:center">文档链接</th>
   </tr>
 
   <tr >
