@@ -7,21 +7,25 @@
 
 <a name="O07IU"></a>
 ## 集成说明
-TUIKit支持aar集成和module源码集成两种方式
+TUIKit支持aar集成和module源码集成三种方式
 
 <a name="BrRxs"></a>
 ### aar集成
 如果用aar方式集成，这里需要指定libs文件夹下的aar的名称<br />
-> implementation(name: 'imsdk-xxx', ext: 'aar')
+> implementation(name: 'tuikit-xxx', ext: 'aar')
 
-最新aar下载：链接
-<a name="FvpOK"></a>
+最新aar下载：https://github.com/tencentyun/TIMSDK/tree/master/Android/SDK
+
 ### module源码集成
 > implementation project(**':tuikit'**)
 
-最新源码下载：链接
+最新源码下载：https://github.com/tencentyun/TIMSDK/tree/master/Android
 
-<a name="yVdoN"></a>
+### jcenter集成
+> compile 'com.tencent.imsdk:tuikit:xxx版本'
+
+最新版本号参考：https://bintray.com/ilive/maven/tuikit
+
 ## 初始化
 在Application的onCreate中初始化即可：
  ```
