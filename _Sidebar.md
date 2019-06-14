@@ -18,7 +18,7 @@
     * [iOS](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-iOS%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B6%88%E6%81%AF)
     * [Android](https://github.com/tencentyun/TIMSDK/wiki/TUIKit-Android%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B6%88%E6%81%AF)
 
-## IMSDK v2 v3 v4 接口变化
+## IMSDK各版本接口变化
 
 - [iOS](https://github.com/tencentyun/TIMSDK/wiki/Android-IMSDK-%E6%8E%A5%E5%8F%A3%E5%8F%98%E5%8C%96%EF%BC%88v2---v3---v4%EF%BC%89)
 - [Android](https://github.com/tencentyun/TIMSDK/wiki/iOS-IMSDK-%E6%8E%A5%E5%8F%A3%E5%8F%98%E5%8C%96%EF%BC%88v2---v3---v4%EF%BC%89)
