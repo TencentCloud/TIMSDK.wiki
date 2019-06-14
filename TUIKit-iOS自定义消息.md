@@ -4,7 +4,11 @@
 
 通过设置 `TUIChatController` 回调 delegate，开发者可以控制具体的 `TUIMessageCell` 实例，达到定制消息的目的。
 
-示例：<br />![image.png](https://cdn.nlark.com/yuque/0/2019/png/367185/1560496627443-94c131ed-8fe8-4352-bc79-ff346a2dc543.png#align=left&display=inline&height=517&name=Snip20190614_40.png&originHeight=443&originWidth=257&size=136362&status=done&width=300)
+示例：<br />
+<div align="center">
+<img src="https://cdn.nlark.com/yuque/0/2019/png/367185/1560496627443-94c131ed-8fe8-4352-bc79-ff346a2dc543.png#align=left&display=inline&height=517&name=Snip20190614_40.png&originHeight=443&originWidth=257&size=136362&status=done&width=300" width="300" height="535">
+</div>
+
 
 红色线框是客服发过来的一段自定义消息。 `TUIKit` 内部并没有实现这种现实效果，因此需要您自己实现。分析后可发现，只需在 `TUIMessageCell` 的 container 里，添加两个 UILabel ，即可达到显示效果。
 
