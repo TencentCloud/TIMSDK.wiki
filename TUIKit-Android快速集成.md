@@ -39,11 +39,19 @@ dependencies {
  ```
 public class DemoApplication extends Application {
  
+     public static final int SDKAPPID = "您的SDKAppId";
+ 
      @Override
      public void onCreate() {
          super.onCreate();
 
-         TUIKit.init(this, sdkAppID, TUIKit.getConfigs());
+        // 配置一些Config，按需配置
+        TUIKitConfigs configs = TUIKit.getConfigs();
+        configs.setSdkConfig(new TIMSdkConfig(SDKAPPID));
+        configs.setCustomFaceConfig(new CustomFaceConfig());
+        configs.setGeneralConfig(new GeneralConfig());
+
+        TUIKit.init(this, SDKAPPID, configs);
      }
  }
 ```
