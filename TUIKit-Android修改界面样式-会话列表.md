@@ -73,5 +73,5 @@ public static void customizeConversation(final ConversationLayout layout) {
     });
 }
 ```
-更多详细api可以参考一个链接。
+更多详细api可以参考：[ConversationLayoutHelper.java](https://github.com/tencentyun/TIMSDK/blob/master/Android/app/src/main/java/com/tencent/qcloud/tim/demo/helper/ConversationLayoutHelper.java)。
 
