@@ -25,6 +25,17 @@ pod update
 
 等待执行完成即可使用。
 
+### 手动集成
+**非常不建议您手动集成TUIKit**.
+
+手动集成请将`TUIKit`和`ImSDK`目录添加到您的工程，您需要在Framework Search Path中加上ImSDK的文件路径。
+TUIKit使用了以下第三方库
++ [MMLayout](https://github.com/annidy/MMLayou)
++ [SDWebImage](https://github.com/SDWebImage/SDWebImage)
++ [ReactiveObjC](https://github.com/ReactiveCocoa/ReactiveObjC.git)
++ [Toast](https://github.com/scalessec/Toast)
+
+请确保也集成到您的项目中。
 
 <a name="iIlBS"></a>
 ## 引用 TUIKit
