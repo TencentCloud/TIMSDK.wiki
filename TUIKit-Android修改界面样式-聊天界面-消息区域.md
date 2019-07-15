@@ -7,7 +7,10 @@
 <br />MessageLayout继承自RecyclerView，这里提供了方法可以修改聊天背景、气泡、文字、是否显示昵称等，更多可以参考链接，这里我们介绍一些常见的用法：
 <a name="Ixa0Z"></a>
 #### 2.2.1 修改聊天背景
-TODO 缺图<br />MessageLayout作为View的一个子类，可以自己设置背景，像这样：
+<div align="center">
+<img src="https://cdn.nlark.com/yuque/0/2019/jpeg/367185/1563182506889-6b929905-9eb0-46c0-b271-3fdf13b7e7a7.jpeg#align=left&display=inline&height=519&name=TUIKit%E4%BF%AE%E6%94%B9%E8%83%8C%E6%99%AF.jpeg&originHeight=1920&originWidth=1080&size=140710&status=done&width=292" width="300" height="535">
+</div>
+<br />MessageLayout作为View的一个子类，可以自己设置背景，像这样：
 ```java
 // 从ChatLayout里获取MessageLayout
 MessageLayout messageLayout = layout.getMessageLayout();
@@ -105,7 +108,7 @@ messageLayout.setChatTimeFontColor(0xEE00EE00);
 <a name="76QpJ"></a>
 #### 2.2.7 修改聊天的提示信息样式
 <div align="center">
-<img src="https://cdn.nlark.com/yuque/0/2019/png/366128/1559823005262-b65f8551-5922-4f89-8f7b-0136acf762af.png#align=left&display=inline&height=531&name=image.png&originHeight=1890&originWidth=1068&size=422049&status=done&width=300" width="300" height="535">
+<img src="https://cdn.nlark.com/yuque/0/2019/png/367185/1563182784694-0a10f07c-535a-45d0-b5f4-0605a8e83cf3.png" width="300" height="535">
 </div>
 <br />群聊时会有某人加入群聊或者退群等提示消息，该消息也可以单独设置，默认与聊天时间线样式一致。
 
