@@ -11,6 +11,7 @@
 <img src="https://cdn.nlark.com/yuque/0/2019/jpeg/367185/1563182506889-6b929905-9eb0-46c0-b271-3fdf13b7e7a7.jpeg#align=left&display=inline&height=519&name=TUIKit%E4%BF%AE%E6%94%B9%E8%83%8C%E6%99%AF.jpeg&originHeight=1920&originWidth=1080&size=140710&status=done&width=292" width="300" height="535">
 </div>
 <br />MessageLayout作为View的一个子类，可以自己设置背景，像这样：
+
 ```java
 // 从ChatLayout里获取MessageLayout
 MessageLayout messageLayout = layout.getMessageLayout();
