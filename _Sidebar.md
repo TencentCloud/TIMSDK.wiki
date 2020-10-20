@@ -24,7 +24,7 @@
 - [Android](https://github.com/tencentyun/TIMSDK/wiki/iOS-IMSDK-%E6%8E%A5%E5%8F%A3%E5%8F%98%E5%8C%96%EF%BC%88v2---v3---v4%EF%BC%89)
 - [Windows](https://github.com/tencentyun/TIMSDK/wiki/Windows-IMSDK-%E6%8E%A5%E5%8F%A3%E5%8F%98%E5%8C%96%EF%BC%88v2---v4%EF%BC%89)
 
-## 巧用 Git 分支管理自动合并升级 TUIKit 源码
+## 效率贴士
 
-* [自动合并，省时省力](https://github.com/tencentyun/TIMSDK/wiki/%E5%B7%A7%E7%94%A8-Git-%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86%E8%87%AA%E5%8A%A8%E5%8D%87%E7%BA%A7-TUIKit-%E6%BA%90%E7%A0%81)
+[巧用 Git 分支管理，自动合并升级 TUIKit 源码](https://github.com/tencentyun/TIMSDK/wiki/%E5%B7%A7%E7%94%A8-Git-%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86%E8%87%AA%E5%8A%A8%E5%8D%87%E7%BA%A7-TUIKit-%E6%BA%90%E7%A0%81)
 
