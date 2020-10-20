@@ -26,7 +26,7 @@
 
 **三、合并分支 master 到 mix**
 
-1、执行 merge 操作，git merge master，合并官网最新代码。可能会存在冲突代码，需要手动解决一下。
+1、执行 merge 操作，git merge master，合并官网最新代码。可能会存在冲突代码，需要手动解决一下。[这里](https://docs.github.com/cn/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line)有解决冲突的一些方法。
 
 2、把合并后的代码覆盖到您项目里，完成。
 
