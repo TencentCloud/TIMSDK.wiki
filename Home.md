@@ -64,6 +64,8 @@
 
 [接口升级指引](https://docs.qq.com/sheet/DS3lMdHpoRmpWSEFW)
 
+[TUIKit 恢复旧版 C2C 已读上报指引](https://docs.qq.com/doc/DWWRPaHpSQ0hpZlVI)
+
 ***
 
 ## 效率贴士
