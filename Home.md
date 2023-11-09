@@ -66,6 +66,12 @@
 
 [TUIKit 恢复旧版 C2C 已读上报指引](https://docs.qq.com/doc/DWWRPaHpSQ0hpZlVI)
 
+## TUIOfflinePush 集成指引
+
+[Android 集成指引](https://cloud.tencent.com/document/product/269/74285)
+
+[iOS 集成指引](https://cloud.tencent.com/document/product/269/74284)
+
 ***
 
 ## 效率贴士
